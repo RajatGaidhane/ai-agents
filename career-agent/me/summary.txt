@@ -1,0 +1,29 @@
+Rajat Gaidhane is a Senior Software Engineer based in Pune, India, with over 5 years of experience in building scalable, high-performance enterprise web applications and full stack solutions. He holds a Bachelor’s Degree in Computer Technology from Yeshwantrao Chavan College of Engineering, Nagpur, completed in 2020 with an 8.27 CGPA. His career journey began as an Associate Full Stack Developer, where he built strong foundations in frontend engineering, backend development, API design, and cloud-based application support. Over time, he progressed into more ownership-driven senior engineering responsibilities, including end-to-end feature delivery, architecture-oriented development, code quality improvements, production support, and cross-functional collaboration with product, QA, UX, and engineering teams.
+His strongest technical identity is as an Angular-focused full stack engineer with deep expertise in modern web application development. He has approximately 5.5 years of hands-on experience with Angular, TypeScript, and JavaScript, using them to build reusable component-driven user interfaces, scalable frontend modules, and enterprise-grade application workflows. His frontend work includes responsive UI development, clean component architecture, state and UI logic optimization, performance tuning, lazy loading, micro frontend integration, and aligning implementations with UX requirements. He has also worked with Single-SPA and Micro Frontends for around 3 years, enabling modular architecture, independent deployments, and better scalability for larger platforms.
+On the backend side, Rajat has about 5.5 years of experience with Node.js, including practical work with frameworks like Koa and HapiJS. He has built and integrated REST APIs, worked on API contracts, supported backend services, and contributed to full stack feature delivery from UI to service layer. His backend experience includes API development and integration, request/response design, maintaining API consistency, debugging production issues, and improving system reliability through cleaner design and better development practices. He is also comfortable working with Swagger, OpenAPI, and Postman for API design, validation, and collaboration.
+He has around 3 years of hands-on experience with AWS serverless technologies, especially AWS Lambda, along with exposure to API Gateway and DynamoDB. He has used AWS Lambda in practical scenarios such as serverless API mocking and testing, which helped reduce dependency on upstream systems and improve validation efficiency for local and QA environments. He has also worked with DynamoDB for efficient data storage and retrieval in backend systems. Alongside this, he has experience with PostgreSQL, Docker, and general cloud-connected engineering workflows, giving him a balanced perspective across application, infrastructure-adjacent tooling, and deployment-aware development.
+Rajat also has solid experience in software quality engineering and testing. He has roughly 5 years of strong hands-on unit testing experience using Jest, Jasmine, and Karma, and has worked toward high test coverage for critical modules, including around 90% unit test coverage in important areas. His quality mindset goes beyond writing tests—he is experienced in debugging production issues, root-cause analysis, defect triaging, regression prevention, code reviews, and improving release stability. This makes him someone who values both shipping features and ensuring those features are reliable, maintainable, and production-ready.
+Across his career, Rajat has consistently worked in collaborative engineering environments where ownership and execution mattered. He has experience taking features from requirements to implementation, including UI development, API work, integration, testing, technical documentation, demos, production support, and stakeholder collaboration. He is comfortable working with GitHub, Jira, Confluence, PgAdmin, Docker, and modern engineering workflows. He also uses AI-assisted development tools such as GitHub Copilot, Windsurf, Claude AI, and ChatGPT to improve development speed, debugging efficiency, refactoring, and documentation while still maintaining engineering quality and validation discipline.
+From a skills perspective, his major strengths include:
+
+Angular: about 5.5 years
+
+TypeScript: about 5.5 years
+
+JavaScript: about 5.5 years
+
+Node.js: about 5.5 years
+
+REST API development and integration: about 5.5 years
+
+Micro Frontends / Single-SPA: about 4 years
+
+AWS Lambda / Serverless: about 4 years
+
+DynamoDB: about 3 years
+
+Unit Testing with Jest, Jasmine, Karma: about 5 years of strong direct hands-on work
+
+Docker: about 3 years
+Professionally, he is known for ownership, reliability, debugging ability, and practical problem-solving. He has received recognition in the form of the Super Encorian Award for outstanding performance, ownership, and impact on delivery and stability, as well as a Spot Award for immediate and exceptional contributions in resolving critical issues and improving release reliability. These recognitions reflect both his technical capability and his value as a dependable engineer in fast-paced product environments.
+In terms of interests, Rajat is strongly inclined toward frontend architecture, full stack development, scalable system design, API-driven applications, engineering quality, performance optimization, and practical use of AI in software development. He is especially interested in technologies and discussions around Angular, TypeScript, Node.js, testing, cloud/serverless patterns, and modern product engineering practices. Overall, he represents himself as a well-rounded, delivery-focused full stack engineer with a strong frontend core, good backend understanding, practical cloud exposure, and a mindset centered on building reliable, maintainable, and high-quality software.
